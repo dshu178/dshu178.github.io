@@ -9,11 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
-* [Dan Shu Resume](https://github.com/dshu178/dshu178.github.io/blob/master/files/AMS_Validation_DanShu_20260424.pdf)
+* [Dan Shu Resume](https://github.com/dshu178/dshu178.github.io/blob/master/files/DanShu_Resume_AI_20261229.pdf)
 
 
 Highlights
 ======
+* Applied AI for hardware engineering: AI coding agents, AI assistants and data analysis.
 * Pioneered a multi-tool SerDes simulation framework (SystemVue, ADS, MATLAB) to enhance design quality and reduce validation cycle time for Signal Integrity and Package Integrity characterization.
 * Seasoned RF Front End architect for battery driven mobile and access point reference design.
 * Optical communication module and HighSpeed I/O silicon experience such as PCIE, 802.3, Coherent, NRZ/PAM4, ROSA/TOSA, Laser/photo diode, TIA, Laser Driver, CDR, Equalizer.
@@ -25,6 +26,15 @@ Highlights
 
 Work experience
 ======
+
+### Principal Member of Technical Staff (PMTS) at [AMD](https://www.amd.com/), Santa Clara
+> June 2026 — present
+#### System engineering and architecture for high-speed SerDes.
+
+* SerDes (Ethernet and PCIe) system engineering and architecture.
+  * Validation and signal-integrity simulation.
+* AI enablement.
+  * Applying AI to hardware engineering workflows.
 
 ### Principal Validation Engineer at [Marvell Technology ](https://www.marvell.com/), Santa Clara
 > May 2024 — present
